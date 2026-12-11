@@ -1,0 +1,9 @@
+id,name,gender,age,marks,result
+1,sai,male,25,85,p
+2,mani,male,23,90,p
+3,madhu,female,20,60,p
+4,nandhu,female,19,45,f
+5,chand,male,22,35,f
+6,ram,male,,70,p
+2,mani,male,23,90,p
+3,madhu,female,20,60,p
